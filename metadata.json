@@ -1,0 +1,5 @@
+{
+  "name": "NutriPulse AI Recipe Generator",
+  "description": "An AI-powered recipe generator that provides personalized and healthy recipes based on your dietary needs, available ingredients, and wellness goals.",
+  "requestFramePermissions": []
+}
